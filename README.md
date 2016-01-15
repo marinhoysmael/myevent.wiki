@@ -6,6 +6,7 @@ This project is a simple example of using the OrmLite framework as access contro
 
 
 **# (Português)**
+
 Projeto apresentado a disciplina de Banco de Dados Movel da especialização em Desenvolvimento de Sistemas para plataformas móveis.
 
 Este projeto, é um simples exemplo da utilização do Framework **OrmLite como interface de controle de acesso ao Banco de Dados Sqlite**, para aplicações móveis na plataforma Android.
